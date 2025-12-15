@@ -1,0 +1,26 @@
+{
+    "HomePage": {
+        "title": "Real Estate Portal",
+        "subtitle": "Find your dream home"
+    },
+    "Hero": {
+        "title": "Real Estate Portal",
+        "subtitle": "Find your dream home",
+        "searchPlaceholder": "Where do you want to live? (Madrid, Valencia...)",
+        "searchButton": "Search"
+    },
+    "Property": {
+        "details": "View Details",
+        "description": "Description",
+        "features": "Features",
+        "interested": "Interested?",
+        "contactAgent": "Contact Agent",
+        "back": "Back to properties",
+        "contactText": "Contact agent {agentId} directly or make an offer.",
+        "priceMonth": "/ month"
+    },
+    "Common": {
+        "myProperties": "My Properties",
+        "addProperty": "+ Add Property"
+    }
+}

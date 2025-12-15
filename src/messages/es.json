@@ -1,0 +1,26 @@
+{
+  "HomePage": {
+    "title": "Portal Inmobiliario",
+    "subtitle": "Encuentra tu hogar ideal"
+  },
+  "Hero": {
+    "title": "Portal Inmobiliario",
+    "subtitle": "Encuentra tu hogar ideal",
+    "searchPlaceholder": "¿Dónde quieres vivir? (Madrid, Valencia...)",
+    "searchButton": "Buscar"
+  },
+  "Property": {
+    "details": "Ver detalles",
+    "description": "Descripción",
+    "features": "Características",
+    "interested": "¿Interesado?",
+    "contactAgent": "Contactar Agente",
+    "back": "Volver a propiedades",
+    "contactText": "Contacta al agente {agentId} directamente o haz una oferta.",
+    "priceMonth": "/ mes"
+  },
+  "Common": {
+    "myProperties": "Mis Propiedades",
+    "addProperty": "+ Agregar Propiedad"
+  }
+}

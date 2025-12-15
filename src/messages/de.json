@@ -1,0 +1,26 @@
+{
+    "HomePage": {
+        "title": "Immobilienportal",
+        "subtitle": "Finden Sie Ihr Traumhaus"
+    },
+    "Hero": {
+        "title": "Immobilienportal",
+        "subtitle": "Finden Sie Ihr Traumhaus",
+        "searchPlaceholder": "Wo möchten Sie wohnen?",
+        "searchButton": "Suchen"
+    },
+    "Property": {
+        "details": "Details anzeigen",
+        "description": "Beschreibung",
+        "features": "Eigenschaften",
+        "interested": "Interessiert?",
+        "contactAgent": "Makler kontaktieren",
+        "back": "Zurück zu Immobilien",
+        "contactText": "Kontaktieren Sie Makler {agentId} direkt oder machen Sie ein Angebot.",
+        "priceMonth": "/ Monat"
+    },
+    "Common": {
+        "myProperties": "Meine Immobilien",
+        "addProperty": "+ Immobilie hinzufügen"
+    }
+}

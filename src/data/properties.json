@@ -1,0 +1,223 @@
+[
+  {
+    "id": "1",
+    "slug": "luxury-apartment-madrid-center",
+    "title": {
+      "es": "Apartamento de Lujo en el Centro",
+      "en": "Luxury Apartment in City Center",
+      "fr": "Appartement de Luxe au Centre-Ville",
+      "de": "Luxuswohnung im Stadtzentrum",
+      "pt": "Apartamento de Luxo no Centro"
+    },
+    "description": {
+      "es": "Espectacular apartamento renovado con vistas a la Gran Vía. Acabados de primera calidad, domótica integrada y terraza privada.",
+      "en": "Spectacular renovated apartment overlooking Gran Vía. High-quality finishes, integrated home automation, and private terrace.",
+      "fr": "Appartement spectaculaire rénové avec vue sur Gran Vía. Finitions de haute qualité, domotique intégrée et terrasse privée.",
+      "de": "Spektakuläre renovierte Wohnung mit Blick auf die Gran Vía. Hochwertige Oberflächen, integrierte Hausautomation und private Terrasse.",
+      "pt": "Espetacular apartamento renovado com vista para a Gran Vía. Acabamentos de alta qualidade, automação residencial integrada e terraço privado."
+    },
+    "price": 850000,
+    "currency": "EUR",
+    "type": "apartment",
+    "status": "sale",
+    "location": {
+      "lat": 40.4203,
+      "lng": -3.7058,
+      "address": "Calle Gran Vía, 42",
+      "city": "Madrid"
+    },
+    "features": [
+      "Terrace",
+      "Elevator",
+      "Air Conditioning",
+      "Smart Home"
+    ],
+    "images": [
+      "https://cdn.pixabay.com/photo/2018/07/08/18/25/lake-geneva-3524431_1280.jpg",
+      "https://media.istockphoto.com/id/1347784849/es/foto/vista-panor%C3%A1mica-de-un-hermoso-jard%C3%ADn-paisaj%C3%ADstico-con-un-c%C3%A9sped-verde-cortado.jpg?s=1024x1024&w=is&k=20&c=ewXgRYyf831cX-dpQIQLjfvfHC93_1udlt-Q-Q_k0vU="
+    ],
+    "agentId": "agent-1",
+    "createdAt": "2024-03-10T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "slug": "cozy-house-barcelona-gracia",
+    "title": {
+      "es": "Casa Acogedora en Gràcia",
+      "en": "Cozy House in Gracia",
+      "fr": "Maison Confortable à Gracia",
+      "de": "Gemütliches Haus in Gracia",
+      "pt": "Casa Aconchegante em Gracia"
+    },
+    "description": {
+      "es": "Encantadora casa unifamiliar en el corazón de Gràcia. Patio interior, vigas vistas y mucha luz natural.",
+      "en": "Charming detached house in the heart of Gracia. Interior patio, exposed beams, and lots of natural light.",
+      "fr": "Charmante maison individuelle au cœur de Gracia. Patio intérieur, poutres apparentes et beaucoup de lumière naturelle.",
+      "de": "Charmantes Einfamilienhaus im Herzen von Gracia. Innenhof, sichtbare Balken und viel natürliches Licht.",
+      "pt": "Encantadora casa independente no coração de Gracia. Pátio interior, vigas expostas e muita luz natural."
+    },
+    "price": 550000,
+    "currency": "EUR",
+    "type": "house",
+    "status": "sale",
+    "location": {
+      "lat": 41.4025,
+      "lng": 2.1585,
+      "address": "Carrer de Verdi, 25",
+      "city": "Barcelona"
+    },
+    "features": [
+      "Garden",
+      "Fireplace",
+      "Quiet Area"
+    ],
+    "images": [
+      "https://media.istockphoto.com/id/639414496/es/foto/hermosa-casa-con-patio-de-hierba-verde.jpg?s=1024x1024&w=is&k=20&c=l3jsnzS6xG-3vn3CVf4-DvCK1fSrZTpe6RI_qE6wsH4="
+    ],
+    "agentId": "agent-2",
+    "createdAt": "2024-03-12T14:30:00Z"
+  },
+  {
+    "id": "3",
+    "slug": "modern-loft-valencia-beach",
+    "title": {
+      "es": "Loft Moderno Frente al Mar",
+      "en": "Modern Loft by the Sea",
+      "fr": "Loft Moderne face à la Mer",
+      "de": "Modernes Loft am Meer",
+      "pt": "Loft Moderno à Beira-mar"
+    },
+    "description": {
+      "es": "Loft diáfano a pocos metros de la playa de la Malvarrosa. Diseño industrial, techos altos y grandes ventanales.",
+      "en": "Open-plan loft just meters from Malvarrosa beach. Industrial design, high ceilings, and large windows.",
+      "fr": "Loft décloisonné à quelques mètres de la plage de la Malvarrosa. Design industriel, hauts plafonds et grandes fenêtres.",
+      "de": "Offenes Loft nur wenige Meter vom Strand Malvarrosa entfernt. Industriedesign, hohe Decken und große Fenster.",
+      "pt": "Loft em plano aberto a poucos metros da praia da Malvarrosa. Design industrial, tetos altos e janelas grandes."
+    },
+    "price": 2500,
+    "currency": "EUR",
+    "type": "apartment",
+    "status": "rent",
+    "location": {
+      "lat": 39.4754,
+      "lng": -0.3298,
+      "address": "Passeig de Neptú, 10",
+      "city": "Valencia"
+    },
+    "features": [
+      "Sea View",
+      "Parking",
+      "Gym"
+    ],
+    "images": [
+      "https://media.istockphoto.com/id/184332617/es/foto/nueva-casa-suburbana-en-el-soleado-tarde-de-verano.jpg?s=1024x1024&w=is&k=20&c=2rx9NRNw23jnqRY9Z62Gl67pE4z8RvBpRucbJpB1tH8="
+    ],
+    "agentId": "agent-1",
+    "createdAt": "2024-03-15T09:15:00Z"
+  },
+  {
+    "id": "4",
+    "slug": "commercial-space-sevilla-historic",
+    "title": {
+      "es": "Local Comercial en Casco Histórico",
+      "en": "Commercial Space in Historic Center",
+      "fr": "Espace Commercial dans le Centre Historique",
+      "de": "Gewerbefläche im historischen Zentrum",
+      "pt": "Espaço Comercial no Centro Histórico"
+    },
+    "description": {
+      "es": "Local ideal para boutique o galería de arte. Ubicación premium cerca de la Catedral de Sevilla. Alto tránsito peatonal.",
+      "en": "Ideal space for a boutique or art gallery. Premium location near Seville Cathedral. High foot traffic.",
+      "fr": "Espace idéal pour boutique ou galerie d'art. Emplacement premium près de la cathédrale de Séville. Fort trafic piétonnier.",
+      "de": "Idealer Raum für Boutique oder Kunstgalerie. Premium-Lage in der Nähe der Kathedrale von Sevilla. Hoher Fußgängerverkehr.",
+      "pt": "Espaço ideal para boutique ou galeria de arte. Localização premium perto da Catedral de Sevilha. Alto tráfego de pedestres."
+    },
+    "price": 350000,
+    "currency": "EUR",
+    "type": "commercial",
+    "status": "sale",
+    "location": {
+      "lat": 37.3891,
+      "lng": -5.9845,
+      "address": "Calle Sierpes, 15",
+      "city": "Sevilla"
+    },
+    "features": [
+      "Showcase",
+      "Storage",
+      "Air Conditioning"
+    ],
+    "images": [
+      "https://media.istockphoto.com/id/1158234455/es/foto/casa-de-nueva-construcci%C3%B3n-artesano.jpg?s=1024x1024&w=is&k=20&c=49ej5G3_u6gxiZ9LebMFDotUo-EdYCC4zPeabD97o3g="
+    ],
+    "agentId": "agent-3",
+    "createdAt": "2024-03-18T16:45:00Z"
+  },
+  {
+    "id": "5",
+    "slug": "villa-ibiza-pool",
+    "title": {
+      "es": "Villa Exclusiva con Piscina Infinita",
+      "en": "Exclusive Villa with Infinity Pool",
+      "fr": "Villa Exclusive avec Piscine à Débordement",
+      "de": "Exklusive Villa mit Infinity-Pool",
+      "pt": "Villa Exclusiva com Piscina Infinita"
+    },
+    "description": {
+      "es": "Villa minimalista con vistas panorámicas al mar. Privacidad total, jardín mediterráneo y acceso directo a cala privada.",
+      "en": "Minimalist villa with panoramic sea views. Total privacy, Mediterranean garden, and direct access to a private cove.",
+      "fr": "Villa minimaliste avec vue panoramique sur la mer. Intimité totale, jardin méditerranéen et accès direct à une crique privée.",
+      "de": "Minimalistische Villa mit Panoramablick auf das Meer. Totale Privatsphäre, mediterraner Garten und direkter Zugang zu einer privaten Bucht.",
+      "pt": "Villa minimalista com vista panorâmica para o mar. Privacidade total, jardim mediterrânico e acesso direto a uma enseada privada."
+    },
+    "price": 2800000,
+    "currency": "EUR",
+    "type": "house",
+    "status": "sale",
+    "location": {
+      "lat": 38.9067,
+      "lng": 1.4206,
+      "address": "Carrer de la Mola, 8",
+      "city": "Ibiza"
+    },
+    "features": [
+      "Infinity Pool",
+      "Sea View",
+      "Private Garden",
+      "Guest House"
+    ],
+    "images": [
+      "https://media.istockphoto.com/id/1391827641/es/foto/hermoso-exterior-de-la-casa-por-la-noche-con-c%C3%A9sped-verde-saludable-y-macizos-de-flores.jpg?s=1024x1024&w=is&k=20&c=mJC2ololdmTXkOIn6HReFbHWSI3fcl7Wb8XkxUsWolc="
+    ],
+    "agentId": "agent-2",
+    "createdAt": "2024-03-20T11:20:00Z"
+  },
+  {
+    "id": "b4f93008-8884-4545-904c-fffbe45403fc",
+    "slug": "casa-de-lujo-en-marbella-b4f93008",
+    "title": {
+      "es": "Casa de Lujo en Marbella"
+    },
+    "description": {
+      "es": "a 5 minutos de la playa"
+    },
+    "price": 680000,
+    "currency": "EUR",
+    "type": "house",
+    "status": "sale",
+    "location": {
+      "lat": 36.51726987779547,
+      "lng": -4.869798668514822,
+      "city": "Marbella",
+      "address": "Mirador 14"
+    },
+    "features": [
+      "New Listing"
+    ],
+    "images": [
+      "https://media.istockphoto.com/id/1223016829/es/foto/hermosa-casa-de-lujo-exterior-al-atardecer-cuenta-con-garaje-para-tres-coches-y-c%C3%A9sped-cuidado.jpg?s=1024x1024&w=is&k=20&c=8547VugI3KKyqtgt8yD7hhsRs2HBpQYDGTw7rmxKcO0="
+    ],
+    "agentId": "user-current",
+    "createdAt": "2025-12-15T12:11:34.373Z"
+  }
+]

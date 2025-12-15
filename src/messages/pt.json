@@ -1,0 +1,26 @@
+{
+    "HomePage": {
+        "title": "Portal Imobiliário",
+        "subtitle": "Encontre a casa dos seus sonhos"
+    },
+    "Hero": {
+        "title": "Portal Imobiliário",
+        "subtitle": "Encontre a casa dos seus sonhos",
+        "searchPlaceholder": "Onde você quer morar?",
+        "searchButton": "Buscar"
+    },
+    "Property": {
+        "details": "Ver detalhes",
+        "description": "Descrição",
+        "features": "Características",
+        "interested": "Interessado?",
+        "contactAgent": "Contatar Agente",
+        "back": "Voltar para imóveis",
+        "contactText": "Contate o agente {agentId} diretamente ou faça uma oferta.",
+        "priceMonth": "/ mês"
+    },
+    "Common": {
+        "myProperties": "Minhas Propriedades",
+        "addProperty": "+ Adicionar Propriedade"
+    }
+}

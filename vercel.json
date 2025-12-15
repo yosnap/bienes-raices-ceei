@@ -1,0 +1,6 @@
+{
+    "crons": [],
+    "env": {
+        "N8N_WEBHOOK_URL": "https://example.com/n8n/webhook"
+    }
+}
