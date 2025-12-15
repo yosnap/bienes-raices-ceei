@@ -5,6 +5,7 @@ import { Link, usePathname } from "@/i18n/routing";
 import { Map, Home as HomeIcon } from "lucide-react";
 import { ThemeProvider } from "next-themes";
 import { useTheme } from "next-themes";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 
 export default function Navbar() {
@@ -25,9 +26,7 @@ export default function Navbar() {
                 >
                     {theme === "dark" ? "☀️" : "🌙"}
                 </button>
-                {/* Lang switcher placeholder */}
-                <Link href="/" locale="es" className="text-sm font-medium hover:underline">ES</Link>
-                <Link href="/" locale="en" className="text-sm font-medium hover:underline">EN</Link>
+                <LanguageSwitcher />
             </div>
         </nav>
     );

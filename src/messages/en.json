@@ -1,7 +1,10 @@
 {
     "HomePage": {
         "title": "Real Estate Portal",
-        "subtitle": "Find your dream home"
+        "subtitle": "Find your dream home",
+        "featuredTitle": "Featured Properties",
+        "featuredSubtitle": "Explore available options in the visible area",
+        "showingResults": "Showing {count} results"
     },
     "Hero": {
         "title": "Real Estate Portal",

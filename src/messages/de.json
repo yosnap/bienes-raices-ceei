@@ -1,7 +1,10 @@
 {
     "HomePage": {
         "title": "Immobilienportal",
-        "subtitle": "Finden Sie Ihr Traumhaus"
+        "subtitle": "Finden Sie Ihr Traumhaus",
+        "featuredTitle": "Hervorgehobene Immobilien",
+        "featuredSubtitle": "Erkunden Sie verfügbare Optionen",
+        "showingResults": "Zeige {count} Ergebnisse"
     },
     "Hero": {
         "title": "Immobilienportal",

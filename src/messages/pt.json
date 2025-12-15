@@ -1,7 +1,10 @@
 {
     "HomePage": {
         "title": "Portal Imobiliário",
-        "subtitle": "Encontre a casa dos seus sonhos"
+        "subtitle": "Encontre a casa dos seus sonhos",
+        "featuredTitle": "Propriedades em Destaque",
+        "featuredSubtitle": "Explore as opções disponíveis",
+        "showingResults": "Mostrando {count} resultados"
     },
     "Hero": {
         "title": "Portal Imobiliário",

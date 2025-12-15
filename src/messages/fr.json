@@ -1,7 +1,10 @@
 {
     "HomePage": {
         "title": "Portail Immobilier",
-        "subtitle": "Trouvez la maison de vos rêves"
+        "subtitle": "Trouvez la maison de vos rêves",
+        "featuredTitle": "Propriétés en Vedette",
+        "featuredSubtitle": "Explorez les options disponibles",
+        "showingResults": "Affichage de {count} résultats"
     },
     "Hero": {
         "title": "Portail Immobilier",

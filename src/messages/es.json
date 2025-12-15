@@ -1,7 +1,10 @@
 {
   "HomePage": {
     "title": "Portal Inmobiliario",
-    "subtitle": "Encuentra tu hogar ideal"
+    "subtitle": "Encuentra tu hogar ideal",
+    "featuredTitle": "Propiedades Destacadas",
+    "featuredSubtitle": "Explora las opciones disponibles en el área visible",
+    "showingResults": "Mostrando {count} resultados"
   },
   "Hero": {
     "title": "Portal Inmobiliario",

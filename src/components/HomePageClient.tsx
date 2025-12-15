@@ -7,6 +7,8 @@ import Hero from "@/components/home/Hero";
 import PropertySlider from "@/components/property/PropertySlider";
 import { useState } from "react";
 
+import { useTranslations } from "next-intl";
+
 export default function HomePageClient({
     initialProperties,
     title,
@@ -16,6 +18,7 @@ export default function HomePageClient({
     title: string,
     subtitle: string
 }) {
+    const t = useTranslations("HomePage");
     const [properties, setProperties] = useState<Property[]>(initialProperties);
     const [filteredCount, setFilteredCount] = useState<number>(initialProperties.length);
 
@@ -73,11 +76,11 @@ export default function HomePageClient({
                 <div className="container mx-auto px-4 py-8 -mt-0">
                     <div className="flex justify-between items-end mb-6">
                         <div>
-                            <h2 className="text-2xl font-bold">Propiedades Destacadas</h2>
-                            <p className="text-muted-foreground">Explora las opciones disponibles en el área visible</p>
+                            <h2 className="text-2xl font-bold">{t('featuredTitle')}</h2>
+                            <p className="text-muted-foreground">{t('featuredSubtitle')}</p>
                         </div>
                         <div className="text-sm font-medium text-primary">
-                            Mostrando {properties.length} resultados
+                            {t('showingResults', { count: properties.length })}
                         </div>
                     </div>
 
